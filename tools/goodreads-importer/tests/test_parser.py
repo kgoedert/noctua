@@ -4,6 +4,7 @@ from io import StringIO
 from pathlib import Path
 
 import pytest
+
 from goodreads_importer.exceptions import InvalidGoodreadsFileError
 from goodreads_importer.models.book import Book
 from goodreads_importer.models.import_result import (
