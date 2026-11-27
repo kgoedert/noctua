@@ -1,2 +1,2 @@
-SELECT *
-fROM users
+select *
+from books

@@ -31,3 +31,8 @@ noctua:
   jwt:
     private-key: ${NOCTUA_JWT_PRIVATE_KEY}
     public-key: ${NOCTUA_JWT_PUBLIC_KEY}
+  python:
+    base-url: http://127.0.0.1:8000
+    connect-timeout: 5s
+    read-timeout: 60s
+    auth-token: ${NOCTUA_API_TOKEN}
